@@ -1,7 +1,7 @@
 {
- "versionCode": 22,
- "versionName": "0.22",
- "apk": "https://github.com/dimovie/dimovie-releases/releases/download/v0.22/Sofo-0.22.apk",
- "sha256": "8ee28b292408db049f6b631e2dfc94cc6048d2f44326432e2462ae25c0c209f7",
- "notes": "• DiMovie devient Sofo : nouveau nom, nouveau logo et animation d'ouverture.\n• Expérience cinéma : intro Sofo en 5.1 avant les bandes-annonces, bouton « Lancer le film ».\n• Fiches : âge minimum dans la classification du pays (Tous publics, -12…), aussi sur les émissions TV quand le guide le donne.\n• Profil enfant : icône pouces dans le menu pour refaire son questionnaire de goûts.\n• Retour d'une fiche : l'affiche ouverte reste sélectionnée, même loin dans sa rangée.\n• Sport : chaîne des matchs trouvée en 2 s au lieu de 30 s, matchs en direct en premier dans le bandeau.\n• Gestion des listes revue, démarrage plus rapide."
+ "versionCode": 23,
+ "versionName": "0.23",
+ "apk": "https://github.com/dimovie/dimovie-releases/releases/download/v0.23/Sofo-0.23.apk",
+ "sha256": "2d9e4e4a8ff6716fc67352aa2a87fe19dc315ef8126e3f49c4993155fdac9ae6",
+ "notes": "• Sport : une page par sport avec ses onglets, évènements en affiches de match.\n• MMA : affiche du prochain gala, tous les combats, résultats et résumés vidéo.\n• Formule 1 : prochain Grand Prix avec son tracé, podiums, championnat.\n• Phases finales en tableau ; interrupteur « Sans spoiler ».\n• TV en direct : pause, retour en arrière, retour au direct ; guide plus grand.\n• Pictogrammes 4K, HDR, Dolby Vision et son sur les affiches, les fiches et dans le lecteur.\n• Films et Séries : trois propositions par jour, rangées « pour toi ».\n• Navigation plus fluide, retour à 60 Hz en quittant une vidéo, style uni dans les 7 thèmes."
 }
