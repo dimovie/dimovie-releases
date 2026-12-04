@@ -1,17 +1,17 @@
 {
- "versionCode": 24,
- "versionName": "0.24",
- "apk": "https://github.com/dimovie/dimovie-releases/releases/download/v0.24/Sofo-0.24.apk",
- "sha256": "857180e70ea876fbfee197f508e1880d7f09786866f50ed2fc2bd916358008ee",
+ "versionCode": 25,
+ "versionName": "0.25",
+ "apk": "https://github.com/dimovie/dimovie-releases/releases/download/v0.25/Sofo-0.25.apk",
+ "sha256": "2c2829b25ec7aa04683ee9a7aaffe6bc1b4d410002da6a3387b294f1c9fce605",
  "apks": {
   "arm64-v8a": {
-   "apk": "https://github.com/dimovie/dimovie-releases/releases/download/v0.24/Sofo-0.24-arm64.apk",
-   "sha256": "b08912df7dfdcc8318d36c6fbee3e7e321aae2ecd131e376d4e8b795df051ae5"
+   "apk": "https://github.com/dimovie/dimovie-releases/releases/download/v0.25/Sofo-0.25-arm64.apk",
+   "sha256": "d7073d3fad0c3b5968323887c6c883b40608983b7b23ba5b2a0e2eebb2a677b0"
   },
   "armeabi-v7a": {
-   "apk": "https://github.com/dimovie/dimovie-releases/releases/download/v0.24/Sofo-0.24-arm32.apk",
-   "sha256": "51a9be45fe9ffb18921363987a71876bb7b96278cea2a6535b5c99d078a280ab"
+   "apk": "https://github.com/dimovie/dimovie-releases/releases/download/v0.25/Sofo-0.25-arm32.apk",
+   "sha256": "3be5733fbb5ed529866b71e81a2483a140e5b4044e12b718031c114b31fc562a"
   }
  },
- "notes": "• Beaucoup moins de place sur la box : le guide TV en prend 4 à 5 fois moins, l'application deux fois moins.\n• L'ancien guide est repris une fois, en arrière-plan (quelques minutes).\n• Navigation plus fluide, surtout sur la page MMA.\n• Les prochaines mises à jour seront deux fois plus légères à télécharger."
+ "notes": "• Trakt fonctionne de nouveau (Client ID seul) : épisodes importés et historique envoyé.\n• Épisode suivant proposé dans la dernière minute ; un épisode arrêté au générique compte comme vu.\n• Fin d'épisode : épisode suivant ou retour à la fiche, plus d'écran noir.\n• Recherche sans accents (« leon » trouve « Léon »), résultats classés.\n• Mise en avant affichée dès l'arrivée sur Films et Séries, logos de taille égale."
 }
