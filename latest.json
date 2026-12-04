@@ -1,17 +1,17 @@
 {
- "versionCode": 26,
- "versionName": "0.26",
- "apk": "https://github.com/dimovie/dimovie-releases/releases/download/v0.26/Sofo-0.26.apk",
- "sha256": "4ea890d38a7dea955bb9de4b8507e7e2fe28ea20be0940130d698f3611b58bd3",
+ "versionCode": 27,
+ "versionName": "0.27",
+ "apk": "https://github.com/dimovie/dimovie-releases/releases/download/v0.27/Sofo-0.27.apk",
+ "sha256": "658c653c4f49c3922da01ab3b6b9eeed5160375ff685a520dc7f8a7916398a18",
  "apks": {
   "arm64-v8a": {
-   "apk": "https://github.com/dimovie/dimovie-releases/releases/download/v0.26/Sofo-0.26-arm64.apk",
-   "sha256": "85164daecc66e7e6ad8130b2534d0f6f3b71ba96b3c623dd69a62c33d75a5fbd"
+   "apk": "https://github.com/dimovie/dimovie-releases/releases/download/v0.27/Sofo-0.27-arm64.apk",
+   "sha256": "612e227b0406b918ffad45fb88d4cab305ff6ff665a4209109d829b8e360fb28"
   },
   "armeabi-v7a": {
-   "apk": "https://github.com/dimovie/dimovie-releases/releases/download/v0.26/Sofo-0.26-arm32.apk",
-   "sha256": "058474fd30cc2d168492742b2bcd94b0fbf8dfed40a65060482152babed1ec14"
+   "apk": "https://github.com/dimovie/dimovie-releases/releases/download/v0.27/Sofo-0.27-arm32.apk",
+   "sha256": "a31bfd86dbc63bedec16eec6595bbe7fa41ca81f69700bde46a22552217ad988"
   }
  },
- "notes": "• « Quitter » ferme vraiment Sofo (il ne revient plus sur « Qui regarde ? »).\n• L'icône retrouve le Sofo déjà ouvert, là où tu l'avais laissé.\n• Mise en avant de Films et Séries affichée tout de suite, dès la première visite."
+ "notes": "• La TV en direct ne reste plus figée sur une image : Sofo se reconnecte tout seul.\n• Un changement de son en cours de route ne fait plus basculer la chaîne sur VLC."
 }
