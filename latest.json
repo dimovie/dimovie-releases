@@ -1,17 +1,17 @@
 {
- "versionCode": 27,
- "versionName": "0.27",
- "apk": "https://github.com/dimovie/dimovie-releases/releases/download/v0.27/Sofo-0.27.apk",
- "sha256": "658c653c4f49c3922da01ab3b6b9eeed5160375ff685a520dc7f8a7916398a18",
+ "versionCode": 28,
+ "versionName": "0.28",
+ "apk": "https://github.com/dimovie/dimovie-releases/releases/download/v0.28/Sofo-0.28.apk",
+ "sha256": "741c55eb4b671764b554a350709ccfd91e86ed9f73df593ec604255deab0c0a4",
  "apks": {
   "arm64-v8a": {
-   "apk": "https://github.com/dimovie/dimovie-releases/releases/download/v0.27/Sofo-0.27-arm64.apk",
-   "sha256": "612e227b0406b918ffad45fb88d4cab305ff6ff665a4209109d829b8e360fb28"
+   "apk": "https://github.com/dimovie/dimovie-releases/releases/download/v0.28/Sofo-0.28-arm64.apk",
+   "sha256": "2248b3b9c23f06e450b4f8f6272ea0aca3e61dce1beab40771f7c9d3ac8b4ec5"
   },
   "armeabi-v7a": {
-   "apk": "https://github.com/dimovie/dimovie-releases/releases/download/v0.27/Sofo-0.27-arm32.apk",
-   "sha256": "a31bfd86dbc63bedec16eec6595bbe7fa41ca81f69700bde46a22552217ad988"
+   "apk": "https://github.com/dimovie/dimovie-releases/releases/download/v0.28/Sofo-0.28-arm32.apk",
+   "sha256": "f1fd2fe21da4a9fd67d6946d6dd7cbe19cb8e89550deb86d9ba576f1fda1f184"
   }
  },
- "notes": "• La TV en direct ne reste plus figée sur une image : Sofo se reconnecte tout seul.\n• Un changement de son en cours de route ne fait plus basculer la chaîne sur VLC."
+ "notes": "• « Passer l'intro » pendant le générique des séries, et « Épisode suivant » au vrai générique de fin.\n• Films et Séries s'affichent entiers dès la première visite.\n• Même note partout, et plus fluide pendant une vidéo."
 }
