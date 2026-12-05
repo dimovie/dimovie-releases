@@ -1,17 +1,17 @@
 {
- "versionCode": 29,
- "versionName": "0.29",
- "apk": "https://github.com/dimovie/dimovie-releases/releases/download/v0.29/Sofo-0.29.apk",
- "sha256": "e69dcf167338b80e301079b0e84740fb12bc745c42b3fffded5715a90f61413c",
+ "versionCode": 30,
+ "versionName": "0.30",
+ "apk": "https://github.com/dimovie/dimovie-releases/releases/download/v0.30/Sofo-0.30.apk",
+ "sha256": "be57ab0f2742666c00448a01a9d2e4df2a4dcc9771b7056a47e7ad188bf751d8",
  "apks": {
   "arm64-v8a": {
-   "apk": "https://github.com/dimovie/dimovie-releases/releases/download/v0.29/Sofo-0.29-arm64.apk",
-   "sha256": "09d29fb58c78a5f8c2c75002979728c3e6a81383229a85fdb330cffae52db7b2"
+   "apk": "https://github.com/dimovie/dimovie-releases/releases/download/v0.30/Sofo-0.30-arm64.apk",
+   "sha256": "e916e973ee97e7fcdeba91b384550e3809916991ff3c76c5b1296b64bf591dea"
   },
   "armeabi-v7a": {
-   "apk": "https://github.com/dimovie/dimovie-releases/releases/download/v0.29/Sofo-0.29-arm32.apk",
-   "sha256": "0790305ec76d2c4ecb8fcab03da27bd0c087aa8ae5d619a2749d0826c274f06b"
+   "apk": "https://github.com/dimovie/dimovie-releases/releases/download/v0.30/Sofo-0.30-arm32.apk",
+   "sha256": "6acd9ae15349d94d7efdd5002e48ef4204f6f72215e1357b5aeaee724044ae72"
   }
  },
- "notes": "• F1 : revois chaque séance du week-end (essais, qualifs, course) depuis l'affiche du Grand Prix.\n• MMA : classements UFC, et le rang des combattants sur les combats.\n• TV en direct : double ▲ pour remonter, « Reprendre depuis le début » ; Aide lisible en entier."
+ "notes": "• Mise en avant : image entière (haut et bas visibles), fondus doux sans lignes.\n• Plus de petit saut en descendant du menu sur « Voir la fiche »."
 }
